@@ -1,0 +1,72 @@
+.background{
+  background-color: beige;
+  margin: 10px;
+  padding: 20px;
+  color: cyan;
+  border: 3px solid black;
+  border-radius: 5px;
+  text-align: center;
+}
+
+.title{
+  text-align: center;
+}
+
+.ok{
+  text-align: left;
+  width: 300px;
+  margin: 0 auto;
+}
+.info {
+  width: 300px;
+  margin: 0 auto;
+}
+
+.row {
+  display: flex;
+  margin: 5px 0;
+}
+
+.label {
+  width: 140px;   /* quan trọng: giữ cột cố định */
+  font-weight: bold;
+}
+
+.pic{
+ display: block;
+  margin: 20px auto;   /* tự căn giữa */
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;  /* ảnh tròn */
+  object-fit: cover;
+}
+
+.btnfl{
+  background-color: green ;
+ padding: 8px 15px;
+  border: 1px solid black;
+  cursor: pointer;
+  border-radius: 5px;
+  text-align: center;
+  width: 100px;
+  gap:10px ;
+}
+
+.btnufl{
+  background-color: red ;
+ padding: 8px 15px;
+  border: 1px solid black;
+  cursor: pointer;
+  border-radius: 5px;
+  text-align: center;
+  width: 100px;
+}
+
+.all{
+  display: flex;
+  gap: 10px;
+
+  margin-top: auto;   
+  justify-content: center;        /*căn giữa hàng ngang*/
+  padding: 20px;
+}
